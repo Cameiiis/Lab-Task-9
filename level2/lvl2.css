@@ -1,0 +1,17 @@
+body {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  min-height: 100vh;
+}
+
+.quest-card {
+  border-radius: 16px;
+  transition: transform 0.3s ease;
+}
+
+.quest-card:hover {
+  transform: translateY(-5px);
+}
+
+.btn-quest:hover {
+  transform: translateY(-1px);
+}

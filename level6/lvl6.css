@@ -1,0 +1,40 @@
+body {
+  background: linear-gradient(135deg, #2193b0 0%, #6dd5ed 100%) !important;
+  min-height: 100vh;
+}
+
+.doorBtn {
+  transition: all 0.3s ease;
+}
+
+.doorBtn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  border: none;
+}
+
+.btn-warning {
+  background: linear-gradient(135deg, #f2c94c 0%, #f2994a 100%);
+  border: none;
+}
+
+.btn-danger {
+  background: linear-gradient(135deg, #eb3349 0%, #f45c43 100%);
+  border: none;
+}
+
+.alert-success {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  border: none;
+  color: white;
+}
+
+.alert-danger {
+  background: linear-gradient(135deg, #eb3349 0%, #f45c43 100%);
+  border: none;
+  color: white;
+}
